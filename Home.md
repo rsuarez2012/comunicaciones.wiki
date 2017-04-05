@@ -1,0 +1,1 @@
+Bienvenidos a comunicaciones, este sistema se estara diseñando para cubrir una necesidad que presenta la direccion de seguridad social para la gestion de comunicaciones, cabe destacar que dicho sistema su fin va hacer la gestion y seguimiento de todo lo relacionado a dicha direccion.
